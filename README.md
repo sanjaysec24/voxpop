@@ -65,6 +65,8 @@ VOXPOP is a real-time polling platform where creators build and share polls, aud
 
 ## System Architecture
 
+<img width="1672" height="941" alt="VOXPOP Real-Time Polling Architecture (1)" src="https://github.com/user-attachments/assets/01426a10-8e21-47f8-a2ce-cd1eae0e4163" />
+
 ```text
 Audience / Creator
   └──► React Frontend (Vercel)
