@@ -286,7 +286,7 @@ Never commit `.env` or `.env.local` files or expose real credentials.
 
 ## Demo Video
 
-[Watch the VOXPOP Project Demonstration](ADD_YOUR_UNLISTED_YOUTUBE_OR_GOOGLE_DRIVE_VIDEO_LINK_HERE)
+[Watch the VOXPOP Project Demonstration](https://youtu.be/fmOxhnDmcKU?si=g1DMduhID3fvHNd7)
 
 What the demonstration covers:
 - End-to-end application walkthrough (creator auth, poll publishing, Explore, and profile/settings).
